@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#070807">
+  <meta name="description" content="Current service status for Artist DRVVYN Engine, Artist OS Cloud, billing, updates, provider connections, and training resources.">
+  <title>Artist DRVVYN Engine Status</title>
+  <link rel="icon" href="assets/ade-mark.png" type="image/png">
+  <link rel="stylesheet" href="assets/status.css">
+</head>
+<body>
+  <div class="status-backdrop" aria-hidden="true"></div>
+  <header class="status-header">
+    <a class="status-brand" href="https://artistdrvvynengine.com/" aria-label="Artist DRVVYN Engine home">
+      <img src="assets/ade-logo-gold.webp" alt="Artist DRVVYN Engine">
+    </a>
+    <a class="status-help" href="https://artistdrvvynengine.com/support/">Get support</a>
+  </header>
+
+  <main class="status-main">
+    <section class="status-intro" aria-labelledby="status-title">
+      <p class="status-eyebrow">SYSTEM STATUS</p>
+      <h1 id="status-title">The artist-owned system is being monitored.</h1>
+      <p>Live checks cover the services artists rely on to manage, publish, connect, and grow.</p>
+    </section>
+
+    <section class="status-summary" aria-live="polite" aria-atomic="true">
+      <span class="status-summary__light" aria-hidden="true"></span>
+      <div>
+        <p class="status-summary__label">CURRENT STATUS</p>
+        <h2 id="summary-title">Checking services</h2>
+        <p id="summary-copy">Loading the latest independent health report.</p>
+      </div>
+      <time id="last-updated"></time>
+    </section>
+
+    <section class="status-components" aria-labelledby="components-title">
+      <div class="status-section-heading">
+        <div>
+          <p class="status-eyebrow">LIVE COMPONENTS</p>
+          <h2 id="components-title">Artist OS services</h2>
+        </div>
+        <button id="refresh-status" type="button">Refresh status</button>
+      </div>
+      <div id="component-list" class="status-component-list" aria-busy="true"></div>
+    </section>
+
+    <section class="status-note">
+      <p class="status-eyebrow">NEED HELP?</p>
+      <h2>Status is public. Customer details stay private.</h2>
+      <p>This page reports service availability only. Account, billing, and site-specific questions belong in a private support request.</p>
+      <a href="https://artistdrvvynengine.com/support/">Open support</a>
+    </section>
+  </main>
+
+  <footer class="status-footer">
+    <p>&copy; <span id="status-year"></span> DRVVYN Sound LLC. Artist DRVVYN Engine is a product of DRVVYN Sound LLC.</p>
+    <nav aria-label="Legal links">
+      <a href="https://artistdrvvynengine.com/privacy/">Privacy</a>
+      <a href="https://artistdrvvynengine.com/terms/">Terms</a>
+      <a href="https://artistdrvvynengine.com/refund-cancellation/">Refunds</a>
+    </nav>
+  </footer>
+  <script src="assets/status.js" defer></script>
+</body>
+</html>

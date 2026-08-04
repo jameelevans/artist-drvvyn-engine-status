@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-08-04T23:11:23.097Z",
+  "overall": "operational",
+  "components": [
+    {
+      "id": "cloud",
+      "name": "Artist OS Cloud",
+      "description": "Licensing, entitlement, and secure product services.",
+      "status": "operational"
+    },
+    {
+      "id": "updates",
+      "name": "Protected updates",
+      "description": "Private releases and update delivery.",
+      "status": "operational"
+    },
+    {
+      "id": "google",
+      "name": "Google connections",
+      "description": "Sign-in and connected Google services.",
+      "status": "operational"
+    },
+    {
+      "id": "providers",
+      "name": "Music providers",
+      "description": "Spotify, YouTube, Meta, Soundcharts, and related connections.",
+      "status": "operational"
+    },
+    {
+      "id": "billing",
+      "name": "Billing and accounts",
+      "description": "SureCart checkout, subscriptions, and customer access.",
+      "status": "operational"
+    },
+    {
+      "id": "training",
+      "name": "Help and training",
+      "description": "Guides, onboarding, and support resources.",
+      "status": "operational"
+    }
+  ]
+}
